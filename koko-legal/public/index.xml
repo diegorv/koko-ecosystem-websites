@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>ExampleSite</title>
-    <link>http://localhost:62791/</link>
-    <description>Recent content on ExampleSite</description>
+    <title>Koko</title>
+    <link>http://localhost:62812/</link>
+    <description>Recent content on Koko</description>
     <image>
-      <title>ExampleSite</title>
-      <url>http://localhost:62791/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</url>
-      <link>http://localhost:62791/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</link>
+      <title>Koko</title>
+      <url>http://localhost:62812/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</url>
+      <link>http://localhost:62812/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</link>
     </image>
     <generator>Hugo -- 0.157.0</generator>
     <language>en</language>
-    <atom:link href="http://localhost:62791/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:62812/index.xml" rel="self" type="application/rss+xml" />
   </channel>
 </rss>
