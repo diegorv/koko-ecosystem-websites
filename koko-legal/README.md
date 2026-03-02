@@ -1,0 +1,1 @@
+[![Netlify Status](https://api.netlify.com/api/v1/badges/620994b9-b406-4da3-be79-af168d8a28e5/deploy-status)](https://app.netlify.com/projects/polite-macaron-b149f4/deploys)
