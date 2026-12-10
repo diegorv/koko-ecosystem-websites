@@ -1,0 +1,25 @@
+# Hugo build output
+public/
+
+# Hugo cache
+resources/
+
+# Hugo build lock
+.hugo_build.lock
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor backup files
+*.md~
+*.markdown~
+*~
+
+# IDE
+.vscode/
+.idea/
+
+# Environment / secrets
+.env
+.htpasswd
