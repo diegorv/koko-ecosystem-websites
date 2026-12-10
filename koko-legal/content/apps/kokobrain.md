@@ -2,7 +2,7 @@
 title: "Kokobrain"
 description: "A personal desktop note-taking app inspired by Obsidian.md, built with Svelte 5 and Tauri 2."
 summary: "A personal desktop note-taking app inspired by Obsidian.md. Plain Markdown files stored locally — no cloud, no lock-in, privacy first."
-date: 2025-01-01
+date: 2026-03-05
 tags: ["svelte", "tauri", "rust", "markdown", "note-taking"]
 ShowReadingTime: false
 ShowWordCount: false

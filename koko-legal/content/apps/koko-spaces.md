@@ -2,7 +2,7 @@
 title: "koko.spaces"
 description: "Named workspaces and drag-to-snap zones for macOS, in a native Swift menu-bar app."
 summary: "Named workspaces and drag-to-snap zones for macOS. A menu-bar app that groups your windows by task, switches between them with one key, and needs no config file."
-date: 2025-01-01
+date: 2026-11-17
 tags: ["swift", "swiftui", "macos", "window-manager"]
 ShowReadingTime: false
 ShowWordCount: false
