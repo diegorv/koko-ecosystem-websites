@@ -56,6 +56,7 @@ Privacy is a core value of this project. Kokobrain is designed to work entirely 
 - The semantic search model runs locally — no API calls, no telemetry, no cloud processing
 - **No analytics, no tracking, no accounts, no sign-up**
 
-## Source Code
+## Links
 
+- [Website](https://brain.koko.legal)
 - [GitHub](https://github.com/diegorv/koko.brain)
