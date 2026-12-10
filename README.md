@@ -8,6 +8,7 @@ own `netlify.toml`.
 | --- | --- | --- |
 | `koko-legal/` | https://koko.legal | `koko-legal` |
 | `133studio/` | https://133studio.koko.legal | `koko-133studio` |
+| `koko-spaces/` | https://spaces.koko.legal | `koko-spaces` |
 
 `koko-legal/` uses a git submodule for its Hugo theme, so clone with
 `git clone --recurse-submodules` (or run `git submodule update --init`).
