@@ -38,3 +38,5 @@ h1 { font-size: clamp(36px, 6vw, 60px); line-height: 1.1; letter-spacing: -0.02e
 }
 .btn-dark { background: var(--ink); color: #fff; }
 .btn-disabled { cursor: default; }
+.btn-light { background: #fff; color: var(--ink); border-color: #e6e6e6; text-decoration: none; }
+.btn-light:hover { border-color: var(--ink); }

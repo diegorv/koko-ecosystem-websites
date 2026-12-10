@@ -15,3 +15,4 @@ A native desktop app for the Teenage Engineering [EP-133 K.O. II](https://teenag
 ## Links
 
 - [Website](https://133studio.koko.legal)
+- [GitHub](https://github.com/diegorv/koko.133studio)
