@@ -1,10 +1,9 @@
 # koko-ecosystem-websites
 
 Websites for the Koko ecosystem, one folder per site. Each folder is its own
-Netlify project, with that folder set as the project's base directory and its
-own `netlify.toml`.
+Vercel project, with that folder set as the project's root directory.
 
-| Folder | URL | Netlify project |
+| Folder | URL | Vercel project |
 | --- | --- | --- |
 | `koko-legal/` | https://koko.legal | `koko-legal` |
 | `133studio/` | https://133studio.koko.legal | `koko-133studio` |
@@ -16,17 +15,9 @@ own `netlify.toml`.
 
 ## Deploy
 
-A push to `main` does not deploy. Automatic builds are stopped in all four Netlify projects, because each
-production deploy costs Netlify credits (15 each) and the four projects share this repository. Deploy a site by
-hand with the script at the root:
+Every push to `main` builds and publishes all four sites to production; a failed build leaves that site as it was.
+A push to any other branch gets preview URLs and does not touch the live sites.
 
-```sh
-scripts/deploy.sh koko-legal            # publish one site to production
-scripts/deploy.sh 133studio koko-brain  # several at once: each one is a production deploy
-scripts/deploy.sh --draft koko-spaces   # a draft with its own preview URL; the live site is untouched
-```
-
-It refuses a site with uncommitted changes, since it uploads the files on disk. For `koko-legal` it first builds
-with the local Hugo (`hugo --cleanDestinationDir`) and uploads `public/`; the others are uploaded as they are. It
-needs the Netlify CLI (`netlify`), logged in to the account, and Hugo for `koko-legal` (the version pinned in
-`koko-legal/netlify.toml`).
+- `koko-legal/` is built with Hugo using the settings in `koko-legal/vercel.json`. The Hugo version is the
+  `HUGO_VERSION` environment variable of the Vercel project; change it there when you update Hugo locally.
+- The other folders are plain static files, published as they are.

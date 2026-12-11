@@ -1,4 +1,0 @@
-# The Netlify project uses this folder as its base directory. Automatic builds from git
-# are stopped; deploy by hand with scripts/deploy.sh (see the README).
-[build]
-  publish = "."
