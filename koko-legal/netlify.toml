@@ -1,6 +1,8 @@
+# Automatic builds from git are stopped; scripts/deploy.sh builds with the local Hugo and uploads public/.
+# These settings apply only if builds are turned back on in Netlify.
 [build]
   command = "hugo"
   publish = "public"
 
 [build.environment]
-  HUGO_VERSION = "0.157.0"
+  HUGO_VERSION = "0.172.0"
